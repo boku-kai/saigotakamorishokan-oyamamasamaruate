@@ -1,0 +1,113 @@
+{
+ "id": "w317",
+ "repo": "saigotakamorishokan-oyamamasamaruate",
+ "repository": "https://github.com/boku-kai/saigotakamorishokan-oyamamasamaruate",
+ "title": "西郷隆盛書簡 大山正圓宛",
+ "writer": "西郷隆盛",
+ "script": "行書・草書",
+ "era": "幕末・明治",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/13746594",
+   "title": "西郷隆盛書簡　大山正圓宛",
+   "year": null,
+   "source": "https://dl.ndl.go.jp/pid/13746594",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/13746594/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/13746594/images/003.jpg",
+     "thumb": "ndl/13746594/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746594/R0000003",
+     "width": 9448,
+     "height": 3622,
+     "rect": [
+      0,
+      474,
+      2446,
+      2579
+     ]
+    },
+    {
+     "file": "ndl/13746594/images/004.jpg",
+     "thumb": "ndl/13746594/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746594/R0000004",
+     "width": 9448,
+     "height": 3622,
+     "rect": [
+      0,
+      474,
+      9448,
+      2587
+     ]
+    },
+    {
+     "file": "ndl/13746594/images/005.jpg",
+     "thumb": "ndl/13746594/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746594/R0000005",
+     "width": 9448,
+     "height": 3622,
+     "rect": [
+      0,
+      474,
+      9448,
+      2587
+     ]
+    },
+    {
+     "file": "ndl/13746594/images/006.jpg",
+     "thumb": "ndl/13746594/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746594/R0000006",
+     "width": 9448,
+     "height": 3622,
+     "rect": [
+      0,
+      466,
+      9448,
+      2595
+     ]
+    },
+    {
+     "file": "ndl/13746594/images/007.jpg",
+     "thumb": "ndl/13746594/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746594/R0000007",
+     "width": 9448,
+     "height": 3622,
+     "rect": [
+      0,
+      474,
+      9448,
+      2603
+     ]
+    },
+    {
+     "file": "ndl/13746594/images/008.jpg",
+     "thumb": "ndl/13746594/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/13746594/R0000008",
+     "width": 9448,
+     "height": 3622,
+     "rect": [
+      618,
+      466,
+      8830,
+      2595
+     ]
+    }
+   ]
+  }
+ ]
+}
